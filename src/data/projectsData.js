@@ -1,8 +1,46 @@
-export const categories = ["All", "Web", "Mobile", "Testing", "UI/UX", "Product Management"];
+export const categories = ["All", "Web", "Mobile", "Testing", "UI/UX", "Project Management"];
 
 export const projects = [
   {
-    id: 1,
+    id: 3,
+    title: "OAlpha - Business Operations Platform Website",
+    category: "Web",
+    image: "https://res.cloudinary.com/dnxgjpunr/image/upload/v1788526036/Screenshot_2026-09-04_194540_ohfhcc.png",
+    description: "A modern, high-performance web platform built for OAlpha, an enterprise CRM/ERP solutions provider. The project includes an engaging public marketing website with interactive 3D WebGL visuals and a comprehensive administrative dashboard for real-time content management, theming, and blog authoring.",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "CSS Modules",
+      "Framer Motion",
+      "Three.js",
+      "React Three Fiber",
+      "Material UI",
+      "Emotion",
+      "Tiptap Editor",
+      "Tabler Icons",
+      "Responsive Web Design",
+      "Core Web Vitals Optimization"
+    ],
+    features: [
+      "Tech-forward corporate landing page with interactive hero, module showcase, pricing matrix, workflow process, client testimonials, partner marquee, FAQ accordion, and contact CTA",
+      "Interactive 3D WebGL visualization using Three.js and React Three Fiber with GPU optimization, automatic frame loop throttling via IntersectionObserver, and reduced-motion support",
+      "Fluid micro-interactions and scroll-triggered animations powered by Framer Motion and GPU-accelerated CSS transforms and opacity transitions",
+      "Clean dual-zone UI architecture separating the dark-themed public marketing site from the light-themed admin console",
+      "Admin visual customizer featuring dynamic color pickers, typography controls, and real-time desktop and mobile iframe preview modes",
+      "Modern WYSIWYG rich text editor powered by Tiptap for publishing blog articles with media embeds, structured tables, and typography formatting",
+      "Responsive, reader-friendly blog UI featuring dynamic category filtering, table of contents with scrollspy, and related article rails",
+      "Performance-first frontend engineering utilizing React Server Components, next/dynamic lazy loading, image optimization, and zero layout shift"
+    ],
+    role: "Front-End Developer",
+    challenges: "Delivering a visually rich, dark-themed experience with 3D graphics and complex animations while maintaining strong performance and smooth motion on lower-end mobile devices. The project also required two separate design systems to coexist in one Next.js codebase without style conflicts or bundle bloat.",
+    solutions: "Architected modular UI sections with Next.js App Router and React Server Components to keep the client bundle lean. Used next/dynamic to lazily load Three.js canvases, throttled render loops when canvases scroll out of view via IntersectionObserver, and capped device pixel ratio to reduce GPU strain. Design tokens were separated between public routes and administrative routes, with sandboxed iframes for desktop and mobile previews.",
+    lessonsLearned: "Gained deep practical expertise in WebGL performance optimization, dual-design-system architecture in Next.js, and advanced responsive UI engineering. Strengthened skills in designing accessible component systems that deliver rich motion without sacrificing Core Web Vitals or mobile usability.",
+    liveUrl: "https://www.oalpha.vn/"
+  },
+  {
+    id: 2,
     title: "Online Book Introduction and Sales Website",
     category: "Web",
     image: "https://res.cloudinary.com/dnxgjpunr/image/upload/v1784316476/sebook_ogyxoh.png",
@@ -29,7 +67,7 @@ export const projects = [
     lessonsLearned: "Gained deep understanding of microservices architecture and caching strategies.",
     githubUrl: "https://github.com",
     liveUrl: "https://example.com",
-    note:"This project was developed as part of a university coursework assignment. It is no longer actively maintained or under development, and some features or services may be unavailable"
+    note: "This project was developed as part of a university coursework assignment. It is no longer actively maintained or under development, and some features or services may be unavailable"
 
   },
   // {
@@ -53,7 +91,7 @@ export const projects = [
   //   liveUrl: "https://example.com"
   // },
   {
-    id: 2,
+    id: 1,
     title: "LUMIÈRE - Premium Fashion E-Commerce Platform",
     category: "Web",
     image: "https://res.cloudinary.com/dnxgjpunr/image/upload/v1784316700/Screenshot_2026-07-18_022619_br3nqa.png",
