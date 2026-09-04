@@ -2,7 +2,7 @@ export const categories = ["All", "Web", "Mobile", "Testing", "UI/UX", "Project 
 
 export const projects = [
   {
-    id: 3,
+    id: 2,
     title: "OAlpha - Business Operations Platform Website",
     category: "Web",
     image: "https://res.cloudinary.com/dnxgjpunr/image/upload/v1788526036/Screenshot_2026-09-04_194540_ohfhcc.png",
@@ -40,7 +40,7 @@ export const projects = [
     liveUrl: "https://www.oalpha.vn/"
   },
   {
-    id: 2,
+    id: 3,
     title: "Online Book Introduction and Sales Website",
     category: "Web",
     image: "https://res.cloudinary.com/dnxgjpunr/image/upload/v1784316476/sebook_ogyxoh.png",
