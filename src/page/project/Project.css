@@ -63,6 +63,9 @@
   .project-section { padding: 1.5rem 1rem; }
   .project-hero { flex-direction: column; align-items: flex-start; gap: 1rem; }
   .project-hero h1 { font-size: clamp(2.6rem, 9vw, 3.5rem); }
+  .project-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+  .project-filter { justify-content: space-between; gap: 0.4rem; padding: 0.7rem 0.55rem; font-size: 0.66rem; }
+  .project-filter span { min-width: 1.45rem; height: 1.3rem; font-size: 0.64rem; }
   .project-grid { grid-template-columns: 1fr; }
   .project-card-image { aspect-ratio: 1.9; }
   .project-card-body h2 { min-height: 0; font-size: 1.55rem; }
