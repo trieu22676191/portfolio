@@ -146,7 +146,7 @@ const Home = () => {
           </div>
         </div>
       </div>
-      <div className="home-endnote"><span>© 2026 NGUYỄN PHÚ TRIỆU</span><span>MADE WITH CURIOSITY & CODE ↗</span></div>
+      <div className="home-endnote"><span>© 2026 NGUYEN PHU TRIEU</span><span>MADE WITH CURIOSITY & CODE ↗</span></div>
     </div>
   </section>
   );
