@@ -42,6 +42,7 @@ export const projects = [
   {
     id: 3,
     title: "Online Book Introduction and Sales Website",
+    titleLines: ["Online Book Introduction and", "Sales Website"],
     category: "Web",
     image: "https://res.cloudinary.com/dnxgjpunr/image/upload/v1784316476/sebook_ogyxoh.png",
     teamSize: 5,

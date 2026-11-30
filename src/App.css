@@ -8,3 +8,19 @@
   flex: 1;
   width: 100%;
 }
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  text-align: center;
+  margin-bottom: 3.5rem;
+  font-weight: 700;
+}
+
+.section-title span {
+  color: var(--accent-color);
+}
