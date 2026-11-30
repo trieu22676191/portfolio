@@ -75,8 +75,38 @@ const Contact = () => {
         </div>
 
         <div className="contact-layout">
+          <aside className="contact-info-panel">
+            <div className="contact-panel-top contact-info-top"><span>01 / CONTACT INFO</span><span>WHERE TO FIND ME</span></div>
+            <div className="contact-info-body">
+              <h2>Say hello<span>.</span></h2>
+              <p className="contact-info-text">I'm open to internships, freelance work, and conversations about building things for the web.</p>
+
+              <ul className="contact-details">
+                {contactDetails.map(({ label, value, icon: Icon, href }) => (
+                  <li key={label}>
+                    <span className="contact-detail-icon"><Icon aria-hidden="true" /></span>
+                    <span className="contact-detail-copy">
+                      <span className="contact-detail-label">{label}</span>
+                      {href ? <a href={href}>{value}</a> : <span className="contact-detail-value">{value}</span>}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+
+              <div className="contact-social-block">
+                <span className="contact-detail-label">SOCIAL MEDIA</span>
+                <div className="contact-socials">
+                  {socials.map(({ label, url, icon: Icon }) => (
+                    <a key={label} href={url} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}><Icon aria-hidden="true" /></a>
+                  ))}
+                </div>
+              </div>
+            </div>
+            <div className="contact-panel-foot"><span>REPLIES USUALLY WITHIN 24H</span><span>● AVAILABLE</span></div>
+          </aside>
+
           <div className="contact-form-panel">
-            <div className="contact-panel-top"><span><span className="contact-panel-dot" /> 01 / SEND A MESSAGE</span><span>MESSAGE.EXE ↗</span></div>
+            <div className="contact-panel-top"><span><span className="contact-panel-dot" /> 02 / SEND A MESSAGE</span><span>MESSAGE.EXE ↗</span></div>
             <form ref={form} onSubmit={sendEmail} className="contact-form">
               <p className="contact-intro">
                 Have a project in mind or an opportunity you'd like to discuss? Send me a message and I'll get back to you as soon as possible.
@@ -136,36 +166,6 @@ const Contact = () => {
               </button>
             </form>
           </div>
-
-          <aside className="contact-info-panel">
-            <div className="contact-panel-top contact-info-top"><span>02 / CONTACT INFO</span><span>WHERE TO FIND ME</span></div>
-            <div className="contact-info-body">
-              <h2>Say hello<span>.</span></h2>
-              <p className="contact-info-text">I'm open to internships, freelance work, and conversations about building things for the web.</p>
-
-              <ul className="contact-details">
-                {contactDetails.map(({ label, value, icon: Icon, href }) => (
-                  <li key={label}>
-                    <span className="contact-detail-icon"><Icon aria-hidden="true" /></span>
-                    <span className="contact-detail-copy">
-                      <span className="contact-detail-label">{label}</span>
-                      {href ? <a href={href}>{value}</a> : <span className="contact-detail-value">{value}</span>}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-
-              <div className="contact-social-block">
-                <span className="contact-detail-label">SOCIAL MEDIA</span>
-                <div className="contact-socials">
-                  {socials.map(({ label, url, icon: Icon }) => (
-                    <a key={label} href={url} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}><Icon aria-hidden="true" /></a>
-                  ))}
-                </div>
-              </div>
-            </div>
-            <div className="contact-panel-foot"><span>REPLIES USUALLY WITHIN 24H</span><span>● AVAILABLE</span></div>
-          </aside>
         </div>
         <div className="contact-endnote"><span>© 2026 NGUYEN PHU TRIEU</span><span>MADE WITH CURIOSITY & CODE ↗</span></div>
       </div>
